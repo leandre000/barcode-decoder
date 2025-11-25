@@ -16,6 +16,8 @@ from utils.validators import validate_image_file
 from utils.logger import setup_logger
 import config
 
+import utils.transport
+import utils.session
 # Setup logging
 logger = setup_logger('barcode_decoder', str(config.LOG_FILE), config.LOG_LEVEL)
 
