@@ -27,7 +27,6 @@ ENV/
 .venv
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -38,8 +37,6 @@ instance/
 .webassets-cache
 
 # Environment variables
-.env
-.env.local
 
 # Logs
 *.log
@@ -84,3 +81,5 @@ temp/
 
 
 
+config.bat
+node_modules
